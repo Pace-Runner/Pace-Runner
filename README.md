@@ -13,7 +13,7 @@ A showcase of projects I want to highlight.
 
 Hi, I'm **Owen**.
 
-I am a university student passionate about security and finance. I have these repos to showcase projects I care about and skills I have learnt along the way. With that sit back and enjoy!
+I am security and finance. I have these repos to showcase projects I care about and skills I have learnt along the way. With that sit back and enjoy!
 
 ## Connect With Me
 
