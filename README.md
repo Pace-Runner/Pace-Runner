@@ -41,7 +41,6 @@ I am security and finance. I have these repos to showcase projects I care about 
 - [IV-Surface-and-Recovery-Theorem-Plot](https://github.com/Pace-Runner/IV-Surface-and-Recovery-Theorem-Plot) - 3D implementation and visualization of Ross recovery theorem ideas.
 - [SP500-valuation-analysis](https://github.com/Pace-Runner/SP500-valuation-analysis) - Shows undervalued and overvalued sectors and stocks in the S&P 500.
 - [NAS100-Trading-Bot](https://github.com/Pace-Runner/NAS100-Trading-Bot) - NAS100 strategy bot with moving-average signal logic.
-- [AnalyticClarity.com](https://github.com/Pace-Runner/AnalyticClarity.com) - Advanced strategy testing platform.
 
 ### Games
 - [Project Hollow](https://github.com/Pace-Runner/Horror-Escape-Room) - A escape room browser game
