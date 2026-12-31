@@ -43,7 +43,7 @@ I am security and finance. I have these repos to showcase projects I care about 
 - [NAS100-Trading-Bot](https://github.com/Pace-Runner/NAS100-Trading-Bot) - NAS100 strategy bot with moving-average signal logic.
 
 ### Games
-- [Project Hollow]([https://github.com/Pace-Runner/Horror-Escape-Room](https://github.com/Pace-Runner/Project-Hollow/blob/main/README.md)) - A escape room browser game
+- [Project Hollow]([https://github.com/Pace-Runner/Horror-Escape-Room](https://github.com/Pace-Runner/Project-Hollow/blob/main/README.md) - A escape room browser game
 
 ### Software
 - [NBA Analytics](https://github.com/Pace-Runner/NBA-Analytics-Optimisation-Engine/blob/main/README.md) - A sports analytics and prediction platform for the NBA
